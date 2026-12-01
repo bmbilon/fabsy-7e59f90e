@@ -4,6 +4,12 @@ This is the build contract for the AnderHue client file system: the public site 
 
 Fabsy is the software vendor only. AnderHue Paralegal Professional Group, a division of Anderhue Canada Inc. (Don Anderson, licensed by the Law Society of Ontario) owns the clients, files and documents. Client-facing surfaces carry the practice brand. Fabsy appears only as a small software credit where one already exists (landlords page footer, privacy page).
 
+## Phone contacts (December 1, 2026)
+
+AnderHue Paralegal uses **(365) 389-4004** on the public pages, intake, client portal and client email footers. Migration `20261201170000_anderhue_paralegal_phone.sql` updates `ltb_practices.phone`; `src/anderhue/config.ts` supplies the browser fallback. The parent company at `/` uses Don's personal number, **(905) 809-1659**, as Brett directed.
+
+The paralegal number is owned by AnderHue's Twilio account. Its primary incoming-call handler is the TwiML Bin **AnderHue Paralegal - forward to Don**, which dials `+19058091659` with `answerOnBridge="true"` and a 30-second timeout. It does not record calls. Number rental is US$1.15/month plus usage, with automatic balance recharges off. Twilio's saved configuration was verified; a completed live telephone test is still required to verify ringing and audio.
+
 ## Current service scope (November 17, 2026)
 
 AnderHue offers LTB matters, traffic tickets and Notary & Commissioner of Oaths services. `/notary` and `/start?area=notary` are the public entry points. Notary requests use the existing `general` storage/workflow with `category = notary`; this does not reopen small claims, tribunals or other general intake. Migration `20261117210000_anderhue_notary_service.sql` permits this category through public and staff entry points and blocks category changes that would create unrelated matters. Existing historical records remain editable. The public form fixes the category, asks about the document and deadline, and does not book an appointment. Fees and arrangements are confirmed by the practice. The browser catalog overrides the service label; generic shared workflow data remains intact.

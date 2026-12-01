@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* Keep body copy and navigation readable at every breakpoint. */
 .business-card p,.person-copy p:not(.eyebrow){font-size:1rem}.business-card>a,nav,.category,.contact-grid .legal-contact{font-size:.875rem}.category{letter-spacing:.06em}.group-note>span:last-child{font-size:.875rem}
+
+.contact-links{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin:12px 0 28px}.contact-links .email-link{margin:0}.phone-link{display:inline-block;font:400 clamp(1.5rem,2.5vw,2.25rem)/1.4 Newsreader,Georgia,serif;text-decoration-thickness:1px;text-underline-offset:10px;white-space:nowrap}

@@ -112,7 +112,7 @@ export async function runPublicChecks({ browser, origin, buildDir, screenshotDir
     assert.equal(retiredPage.headers.get('location'), '/paralegal/start');
     for (const [href, from] of seen) {
       if (/^(tel:|mailto:)/.test(href)) {
-        assert.match(href, /^tel:\+12899850166$|^mailto:hello@anderhue\.ca(\?.*)?$/, `unexpected contact link ${href} on ${from}`);
+        assert.match(href, /^tel:\+13653894004$|^mailto:hello@anderhue\.ca(\?.*)?$/, `unexpected contact link ${href} on ${from}`);
         continue;
       }
       if (href.startsWith('#')) {
