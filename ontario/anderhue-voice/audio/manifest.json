@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-02",
+  "provider": "ElevenLabs",
+  "voice": "Matilda - Agent, Professional, Audiobook",
+  "model": "Eleven v4",
+  "stability": 50,
+  "similarity": 75,
+  "twilio_visibility": "Protected",
+  "conversion": "ffmpeg -map_metadata -1 -ac 1 -ar 8000 -c:a pcm_s16le",
+  "clips": [
+    {
+      "file": "anderhue-canada-greeting-v2.wav",
+      "script": "Thank you for calling Ander Hue Canada. Our regular business hours are nine a.m. to five p.m., Monday through Friday, Eastern Time. We can't take your call right now, but if you leave your name, number, and reason for calling, we will get back to you.",
+      "sha256": "214024cde97a56e29219f5cea0bec11e100c03c0b81ce63a5141761489a11e97",
+      "source_file": "ElevenLabs_2026-12-02T15_19_24_Matilda - Agent, Professional, Audiobook_pvc_s50_sim75_v4 (1).mp3",
+      "source_sha256": "d9aa3f23ce326c8a07cf092f700a6418fb379ba5ee19b61f11fc10ac78ead25c",
+      "channels": 1,
+      "sample_rate_hz": 8000,
+      "sample_width_bytes": 2,
+      "duration_seconds": 14.6025
+    },
+    {
+      "file": "anderhue-paralegal-greeting-v2.wav",
+      "script": "Thank you for calling Ander Hue Paralegal. Our regular business hours are nine a.m. to five p.m., Monday through Friday, Eastern Time. We can't take your call right now, but if you leave your name, number, and reason for calling, we will get back to you.",
+      "sha256": "827ee566fe78f5fd674c0470845149e0060a48388609f24d18be43f252eec08b",
+      "source_file": "ElevenLabs_2026-12-02T15_27_27_Matilda - Agent, Professional, Audiobook_pvc_s50_sim75_v4.mp3",
+      "source_sha256": "1a36295ca3c96631f7e61054b0832e082ed476ff331141e2cd6271a499465044",
+      "channels": 1,
+      "sample_rate_hz": 8000,
+      "sample_width_bytes": 2,
+      "duration_seconds": 14.6025
+    },
+    {
+      "file": "anderhue-accept-v2.wav",
+      "script": "Ander Hue business call. Press one to accept.",
+      "sha256": "599c04e165cc6e19d3b01eb107b93552b184754aee9137a6d100d873fc37539c",
+      "source_file": "ElevenLabs_2026-12-02T15_28_24_Matilda - Agent, Professional, Audiobook_pvc_s50_sim75_v4.mp3",
+      "source_sha256": "5fd6a9fcaf43ffe83b45d16666e5e433611ca570ea67481f7daec851f88287aa",
+      "channels": 1,
+      "sample_rate_hz": 8000,
+      "sample_width_bytes": 2,
+      "duration_seconds": 3.55275
+    },
+    {
+      "file": "anderhue-goodbye-v2.wav",
+      "script": "Thank you for your message. Goodbye.",
+      "sha256": "33def600c2187802dc91c5ebf5d261b64849189a7bf057b5bd61cf2f61710aa3",
+      "source_file": "ElevenLabs_2026-12-02T15_29_05_Matilda - Agent, Professional, Audiobook_pvc_s50_sim75_v4.mp3",
+      "source_sha256": "d4cf89a3f63ed9c97ace809c3b0c694fa647d4312319f1081a970e9d982f9a5a",
+      "channels": 1,
+      "sample_rate_hz": 8000,
+      "sample_width_bytes": 2,
+      "duration_seconds": 2.27275
+    }
+  ]
+}
