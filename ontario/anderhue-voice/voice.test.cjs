@@ -60,6 +60,8 @@ test('unanswered, declined, busy and failed calls receive the requested greeting
     assert.equal(result[1].attrs.action, `${base}?step=recorded&brand=canada`);
     assert.equal(result[1].attrs.maxLength, 180); assert.equal(result[1].attrs.playBeep, true);
     assert.equal(result[1].attrs.transcribe, false);
+    assert.equal(result[1].attrs.recordingStatusCallback, 'https://anderhue-voice-3358.twil.io/notify');
+    assert.equal(result[1].attrs.recordingStatusCallbackEvent, 'completed');
   }
 });
 test('completed conversations and canceled calls end without voicemail', () => {

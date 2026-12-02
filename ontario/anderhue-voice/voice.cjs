@@ -42,6 +42,8 @@ exports.handler = function (context, event, callback) {
       response.play(audio(`${brand}-greeting`));
       response.record({
         action: url('recorded'), method: 'POST',
+        recordingStatusCallback: `https://${context.DOMAIN_NAME}/notify`,
+        recordingStatusCallbackMethod: 'POST', recordingStatusCallbackEvent: 'completed',
         playBeep: true, timeout: 5, maxLength: 180,
         finishOnKey: '#', transcribe: false, trim: 'trim-silence',
       });
